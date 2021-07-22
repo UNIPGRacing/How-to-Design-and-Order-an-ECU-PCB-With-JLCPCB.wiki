@@ -1,3 +1,5 @@
+![](https://content.instructables.com/ORIG/F6M/5TBT/KPV75JWO/F6M5TBTKPV75JWO.png?auto=webp&frame=1&fit=bounds&md=4c6308fe9bd12d6ceb7c012390b2847d)
+
 There are six main reasons to prototype:
 
 1. Fail early and inexpensively: Real innovation always includes a risk of failure. By building a prototype, you can quickly weed out the approaches that don’t work to focus on the ones that do.
