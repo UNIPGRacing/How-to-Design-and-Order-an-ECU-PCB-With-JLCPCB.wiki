@@ -1,3 +1,5 @@
+![](https://content.instructables.com/ORIG/F9U/KV0P/KRDHVUWD/F9UKV0PKRDHVUWD.png?auto=webp&frame=1&width=1024&fit=bounds&md=2b32ea39e2bfc41eca040ef719b906e5)
+
 We finally reached the final step. To order your PCB navigate to [www.jlcpcb.com](www.jlcpcb.com/RAT) and on the homepage fill in the table with the characteristics of your PCB. Then click on "Quote Now" and the website will redirect you to the ordering page. Now select all the characteristics you require for your PCB or leave it to the defaults if you do not need particular options.
 
 To the top of the webpage click on add gerber files and upload the file you exported in the previous step.
