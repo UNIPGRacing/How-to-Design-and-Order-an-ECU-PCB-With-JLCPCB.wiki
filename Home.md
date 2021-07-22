@@ -1,3 +1,4 @@
+![](https://content.instructables.com/ORIG/F1S/RHF5/KPV75F1T/F1SRHF5KPV75F1T.jpg?auto=webp&frame=1&height=1024&fit=bounds&md=a6a810ea91a8953aa4d05fef469a68b2)
 Welcome to the How-to-Design-and-Order-an-ECU-PCB-With-[JLCPCB](www.jlcpcb.com/RAT) wiki!
 
 This article is proudly sponsored by LCSC and [JLCPCB](www.jlcpcb.com/RAT).
