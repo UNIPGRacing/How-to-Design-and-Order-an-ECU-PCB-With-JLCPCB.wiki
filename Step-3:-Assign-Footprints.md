@@ -1,3 +1,5 @@
+
+
 The next step is to assign footprints to the components. This will help us when we will draw the PCB itself.
 To do this process we will need to know each precise component we will use on our circuit. From this information we can retrieve sone important data such as the dimensions of the component and the number of pins.
 
