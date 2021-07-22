@@ -1,3 +1,5 @@
+![](https://content.instructables.com/ORIG/F04/4H6M/KQXS1ORG/F044H6MKQXS1ORG.png?auto=webp&frame=1&width=1024&fit=bounds&md=85d1852632ed0a6394d428df1c239ff0)
+
 The first step to do to start working on your own PCB is to draw the schematic.
 
 There are a bunch of software to do this such as EasyEDA, a free software that you can access through your browser and KiCAD, a free to download software commonly used for personal projects. All this software are similar one to each other, so the basic principles are the same.
